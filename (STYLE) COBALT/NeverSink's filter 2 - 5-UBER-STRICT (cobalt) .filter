@@ -1,7 +1,7 @@
 #===============================================================================================================
 # NeverSink's Indepth Loot Filter - for Path of Exile 2
 #===============================================================================================================
-# VERSION:  1.0.0
+# VERSION:  1.0.0a
 # TYPE:     5-UBER-STRICT
 # STYLE:    COBALT
 # AUTHOR:   NeverSink
@@ -331,7 +331,7 @@ Show # %D9 $type->exotic->exceptional $tier->oversockt1s3 !exotics_artifacthigh
 	Corrupted False
 	Sockets >= 3
 	Rarity Normal Magic Rare
-	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces" "Two Hand Swords"
+	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
 	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Ancestral Sword" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Conjurer Mantle" "Corsair Coat" "Crescent Dagger" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Grinning Mask" "Imperial Greathelm" "Imperial Sword" "Jade Talisman" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Mechanised Trap" "Messer" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Voltaic Trap" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
 	SetFontSize 45
 	SetTextColor 240 0 0 255
@@ -345,7 +345,7 @@ Show # %D9 $type->exotic->exceptional $tier->oversockt1s2 !exotics_artifacthigh
 	Corrupted False
 	Sockets >= 2
 	Rarity Normal Magic Rare
-	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Traps" "Wands"
+	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
 	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Ancestral Sword" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Conjurer Mantle" "Corsair Coat" "Crescent Dagger" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Grinning Mask" "Imperial Greathelm" "Imperial Sword" "Jade Talisman" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Mechanised Trap" "Messer" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Voltaic Trap" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
 	SetFontSize 45
 	SetTextColor 240 0 0 255
@@ -372,7 +372,7 @@ Show # %D9 $type->exotic->exceptional $tier->chancingoversocket3 !itemproperty_a
 	Corrupted False
 	Sockets >= 3
 	Rarity Normal
-	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces" "Two Hand Swords"
+	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
 	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear"
 	SetFontSize 45
 	SetTextColor 125 255 89 255
@@ -386,7 +386,7 @@ Show # %D9 $type->exotic->exceptional $tier->chancingoversocket2 !itemproperty_a
 	Corrupted False
 	Sockets >= 2
 	Rarity Normal
-	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Traps" "Wands"
+	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
 	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear"
 	SetFontSize 45
 	SetTextColor 125 255 89 255
@@ -400,7 +400,7 @@ Show # %D7 $type->exotic->exceptional $tier->oversockt2s3 !exotics_btier
 	Corrupted False
 	Sockets >= 3
 	Rarity Normal Magic Rare
-	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces" "Two Hand Swords"
+	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
 	SetFontSize 45
 	SetTextColor 0 240 190 255
 	SetBorderColor 0 240 190 255
@@ -413,7 +413,7 @@ Show # %D7 $type->exotic->exceptional $tier->oversockt2s2 !exotics_btier
 	Corrupted False
 	Sockets >= 2
 	Rarity Normal Magic Rare
-	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Traps" "Wands"
+	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
 	SetFontSize 45
 	SetTextColor 0 240 190 255
 	SetBorderColor 0 240 190 255
@@ -4210,7 +4210,7 @@ Show # %D5 $type->uniques $tier->overqualityuniques !uniques_exceptional
 Show # %D5 $type->uniques $tier->oversocketuniques1 !uniques_exceptional
 	Sockets >= 3
 	Rarity Unique
-	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Two Hand Maces" "Two Hand Swords"
+	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 0 240 190 255
@@ -4222,7 +4222,7 @@ Show # %D5 $type->uniques $tier->oversocketuniques1 !uniques_exceptional
 Show # %D5 $type->uniques $tier->oversocketuniques2 !uniques_exceptional
 	Sockets >= 2
 	Rarity Unique
-	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Traps" "Wands"
+	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 0 240 190 255
@@ -5163,19 +5163,19 @@ Show # %D6 $type->leveling->rare->universal $tier->highertier4 !exotics_btier
 #------------------------------------
 # !! Waypoint c21.leveling.rares.low : "Leveling - Gear - Low Tier" : "Leveling"
 
-Show # %H5 $type->leveling->rare->remaining $tier->anythingact1 class == "body armours" "gloves" "boots" "helmets" "tower shields" "crest shields" "targes" "foci" "bucklers" "staves" "sceptres" "wands" "one hand maces" "spears" "one hand swords" "daggers" "traps" "quarterstaves" "two hand maces" "two hand swords" "bows" "crossbows" "talismans" "quivers" "amulets" "belts" "rings" !gear_weakrareleveling1
+Show # %H5 $type->leveling->rare->remaining $tier->anythingact1 class == "body armours" "gloves" "boots" "helmets" "tower shields" "crest shields" "targes" "foci" "bucklers" "staves" "sceptres" "wands" "one hand maces" "spears" "one hand swords" "daggers" "quarterstaves" "two hand maces" "two hand swords" "bows" "crossbows" "talismans" "traps" "quivers" "amulets" "belts" "rings" !gear_weakrareleveling1
 	Rarity Rare
 	AreaLevel <= 16
 	SetFontSize 40
 	SetBackgroundColor 35 35 35 240
 
-Hide # %H4 $type->leveling->rare->remaining $tier->anythingact2 class == "body armours" "gloves" "boots" "helmets" "tower shields" "crest shields" "targes" "foci" "bucklers" "staves" "sceptres" "wands" "one hand maces" "spears" "one hand swords" "daggers" "traps" "quarterstaves" "two hand maces" "two hand swords" "bows" "crossbows" "talismans" "quivers" "amulets" "belts" "rings" !gear_weakrareleveling1
+Hide # %H4 $type->leveling->rare->remaining $tier->anythingact2 class == "body armours" "gloves" "boots" "helmets" "tower shields" "crest shields" "targes" "foci" "bucklers" "staves" "sceptres" "wands" "one hand maces" "spears" "one hand swords" "daggers" "quarterstaves" "two hand maces" "two hand swords" "bows" "crossbows" "talismans" "traps" "quivers" "amulets" "belts" "rings" !gear_weakrareleveling1
 	Rarity Rare
 	AreaLevel <= 24
 	SetFontSize 40
 	SetBackgroundColor 35 35 35 240
 
-Hide # %H3 $type->leveling->rare->remaining $tier->any class == "body armours" "gloves" "boots" "helmets" "tower shields" "crest shields" "targes" "foci" "bucklers" "staves" "sceptres" "wands" "one hand maces" "spears" "one hand swords" "daggers" "traps" "quarterstaves" "two hand maces" "two hand swords" "bows" "crossbows" "talismans" "quivers" "amulets" "belts" "rings" !gear_weakrare1
+Hide # %H3 $type->leveling->rare->remaining $tier->any class == "body armours" "gloves" "boots" "helmets" "tower shields" "crest shields" "targes" "foci" "bucklers" "staves" "sceptres" "wands" "one hand maces" "spears" "one hand swords" "daggers" "quarterstaves" "two hand maces" "two hand swords" "bows" "crossbows" "talismans" "traps" "quivers" "amulets" "belts" "rings" !gear_weakrare1
 	Rarity Rare
 	AreaLevel <= 64
 	SetFontSize 40

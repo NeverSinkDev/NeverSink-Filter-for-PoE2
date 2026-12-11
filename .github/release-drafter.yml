@@ -1,11 +1,20 @@
 template: |
   *All updates are also available through [FilterBlade](https://www.filterblade.xyz) and on the [PoE filter ladder](https://www.pathofexile.com/item-filter/ladder/follower). Major thanks to all patreon supporters to help us fund the continuous development. [Patreon](https://www.patreon.com/Neversink) supporters also receive a Patreon-exclusive [Filter-Auto-Updater](https://youtu.be/i8RJx0s0zsA).*
   
-  - A TON OF CHANGES EDIT THIS LOL!
+  Due to lack of time and filter notes released very late (and me forgetting it) these changelog is incomplete. You'll have to to trust the process this time, sorry :)
+  
+  A ton of changes were done for 1.0!
+  
+  Please update frequently, as there is a lot of unknowns
+  
+  # CHANGES:
+  
   - Adjusted tiering for the new economy. A LOT of things changed, expect a lot of updates!
+  - Added swords, traps, daggers and a ton of changes related to the new shields
   - Added a Xeno-Tierlist for new league items - items from there will be eventually moved into other tierlists, once we know how to handle them
   - Integrated all of the new items into different tierlists all across the filter
-  
+  - Adjusted the tiering of magic tiered items (more of them shown)
+  - Added all the new items
   - All support gems are highlighted stronger in the endgame. All endgame support gems are shown now below Uber-Plus-Strict.
   - All spirit gems are highlighted more. The spirit gem progression still exists for customizing. All spirit gems are shown now below Uber-Plus-Strict.
   - Minor finetuning to spirit and support gems
