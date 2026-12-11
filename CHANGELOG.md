@@ -7,6 +7,30 @@ Suggestions and feedback is highly welcome! Please take a moment to write in our
 Major thanks to all patreon supports to help us fund the continious development. [Patreon](https://www.patreon.com/Neversink) supporters.
 
 ----------------------------------
+# **VERSION 1.0.0** - Official Release Filters
+----------------------------------
+
+Due to lack of time and filter notes released very late (and me forgetting it) these changelog is incomplete. You'll have to to trust the process this time, sorry :)
+
+A ton of changes were done for 1.0!
+
+Please update frequently, as there is a lot of unknowns
+
+# CHANGES:
+
+- Adjusted tiering for the new economy. A LOT of things changed, expect a lot of updates!
+- Added swords, traps, daggers and a ton of changes related to the new shields
+- Added a Xeno-Tierlist for new league items - items from there will be eventually moved into other tierlists, once we know how to handle them
+- Integrated all of the new items into different tierlists all across the filter
+- Adjusted the tiering of magic tiered items (more of them shown)
+- Added all the new items
+- All support gems are highlighted stronger in the endgame. All endgame support gems are shown now below Uber-Plus-Strict.
+- All spirit gems are highlighted more. The spirit gem progression still exists for customizing. All spirit gems are shown now below Uber-Plus-Strict.
+- Minor finetuning to spirit and support gems
+- Dedicated hide rules on filterblade now hide up to tier 4 instead 3 by default
+- Simplified Djinn Barya rules and ultimatum rules (only 1 itemlevel per rule at most)
+
+----------------------------------
 # **VERSION 0.10.4a** - Clean up and preparations
 ----------------------------------
 

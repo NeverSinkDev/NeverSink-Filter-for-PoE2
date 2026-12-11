@@ -1,13 +1,16 @@
 template: |
   *All updates are also available through [FilterBlade](https://www.filterblade.xyz) and on the [PoE filter ladder](https://www.pathofexile.com/item-filter/ladder/follower). Major thanks to all patreon supporters to help us fund the continuous development. [Patreon](https://www.patreon.com/Neversink) supporters also receive a Patreon-exclusive [Filter-Auto-Updater](https://youtu.be/i8RJx0s0zsA).*
   
-  This update focuses on finetuning the filter for the upcoming leagues and preparing for some long-term goals.
+  - A TON OF CHANGES EDIT THIS LOL!
+  - Adjusted tiering for the new economy. A LOT of things changed, expect a lot of updates!
+  - Added a Xeno-Tierlist for new league items - items from there will be eventually moved into other tierlists, once we know how to handle them
+  - Integrated all of the new items into different tierlists all across the filter
   
-  # CHANGES:
-  
-  - Minor style improvements
-  - Established better systems to prevent tierlist duplications
-  - Architecture changes (most of these should not be noticeable to the user yet)
+  - All support gems are highlighted stronger in the endgame. All endgame support gems are shown now below Uber-Plus-Strict.
+  - All spirit gems are highlighted more. The spirit gem progression still exists for customizing. All spirit gems are shown now below Uber-Plus-Strict.
+  - Minor finetuning to spirit and support gems
+  - Dedicated hide rules on filterblade now hide up to tier 4 instead 3 by default
+  - Simplified Djinn Barya rules and ultimatum rules (only 1 itemlevel per rule at most)
   
   ------
 

@@ -6,11 +6,11 @@
     },
     {
       "name": "version",
-      "value": "0.10.4a"
+      "value": "1.0.0"
     },
     {
       "name": "suffix",
-      "value": "Clean up and preparations"
+      "value": "Official Release Filters"
     }
   ]
 }
