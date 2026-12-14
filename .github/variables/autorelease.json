@@ -6,11 +6,11 @@
     },
     {
       "name": "version",
-      "value": "0.10.2a"
+      "value": "1.0.0a"
     },
     {
       "name": "suffix",
-      "value": "Finetuning"
+      "value": "Official Release Filters"
     }
   ]
 }
