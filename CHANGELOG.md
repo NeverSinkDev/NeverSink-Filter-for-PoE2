@@ -7,6 +7,21 @@ Suggestions and feedback is highly welcome! Please take a moment to write in our
 Major thanks to all patreon supports to help us fund the continious development. [Patreon](https://www.patreon.com/Neversink) supporters.
 
 ----------------------------------
+# **VERSION 1.0.0c** - A ton of finetuning
+----------------------------------
+
+Several dozens of updates and fixes have been stacked into this version.
+I apologize for not keeping with a well structured changelog.
+
+This was due to the overwhelming of changes
+
+# CHANGES:
+- Better tiering for 1h-swords, 2h-swords, daggers and traps
+- Integration of all the new uniques as they got discovered
+- A lot of smaller changes, such as itemlevel adjustments, minor strictness changes
+- Augmentation orbs are less strict due to limited endgame supply
+
+----------------------------------
 # **VERSION 1.0.0** - Official Release Filters
 ----------------------------------
 
