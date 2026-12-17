@@ -1,7 +1,7 @@
 #===============================================================================================================
 # NeverSink's Indepth Loot Filter - for Path of Exile 2
 #===============================================================================================================
-# VERSION:  1.0.1
+# VERSION:  1.0.1a
 # TYPE:     3-STRICT
 # STYLE:    DARKMODE
 # AUTHOR:   NeverSink
@@ -883,7 +883,7 @@ Show # %D9 $type->endgame->normalcraft->economy $tier->group1t1 !itemproperty_ae
 	Corrupted False
 	ItemLevel >= 82
 	Rarity Normal
-	BaseType == "Ancestral Sword" "Ancestral Tiara" "Crescent Dagger" "Daggerfoot Shoes" "Maji Talisman" "Obliterator Bow" "Ornate Knife" "Ritual Dagger" "Slipstrike Vest" "Spectral Kris" "Storm Dagger" "Tawhoan Tower Shield" "Tyrant Blade" "Vaal Greaves" "Vile Robe" "Warlord Cuirass"
+	BaseType == "Ancestral Sword" "Ancestral Tiara" "Crescent Dagger" "Daggerfoot Shoes" "Falconer's Jacket" "Maji Talisman" "Obliterator Bow" "Ornate Knife" "Ritual Dagger" "Slipstrike Vest" "Spectral Kris" "Storm Dagger" "Tawhoan Tower Shield" "Tyrant Blade" "Vaal Greaves" "Vile Robe" "Warlord Cuirass"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 127 127 255
@@ -897,7 +897,7 @@ Show # %D7 $type->endgame->normalcraft->economy $tier->group1t2 !itemproperty_be
 	Corrupted False
 	ItemLevel >= 82
 	Rarity Normal
-	BaseType == "Blacksteel Sabatons" "Desolate Crossbow" "Drakeskin Boots" "Gemini Bow" "Gemini Crossbow" "Heavy Trap" "Imperial Greathelm" "Kamasan Tiara" "Mechanised Trap" "Sanctified Staff" "Siege Crossbow" "Sirenscale Gloves" "Sleek Jacket" "Tasalian Focus" "Vaal Mitts"
+	BaseType == "Blacksteel Sabatons" "Desolate Crossbow" "Drakeskin Boots" "Gemini Bow" "Gemini Crossbow" "Heavy Trap" "Imperial Greathelm" "Kamasan Tiara" "Masterwork Trap" "Mechanised Trap" "Sanctified Staff" "Siege Crossbow" "Sirenscale Gloves" "Sleek Jacket" "Tasalian Focus" "Vaal Mitts"
 	SetFontSize 40
 	SetBorderColor 255 127 127
 	SetBackgroundColor 20 20 0 255
@@ -910,7 +910,7 @@ Show # %D9 $type->endgame->normalcraft->economy $tier->group2t1 !itemproperty_ae
 	Corrupted False
 	ItemLevel >= 81
 	Rarity Normal
-	BaseType == "Cinquedea" "Extravagant Crossbow" "Holy Longsword" "Khanda" "Plate Belt" "Solar Amulet"
+	BaseType == "Extravagant Crossbow" "Holy Longsword" "Khanda" "Plate Belt" "Solar Amulet"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 127 127 255
@@ -924,7 +924,7 @@ Show # %D6 $type->endgame->normalcraft->economy $tier->group2t2 !itemproperty_be
 	Corrupted False
 	ItemLevel >= 81
 	Rarity Normal
-	BaseType == "Amethyst Ring" "Ancestral Tiara" "Balanced Longsword" "Dousing Charm" "Gold Amulet" "Gold Ring" "Heavy Trap" "Imperial Greathelm" "Massive Mitts" "Prismatic Ring" "Ruby Ring" "Sapphire Ring" "Sleek Jacket" "Slipstrike Vest" "Swiftstalker Coat" "Topaz Ring" "Vile Robe" "Warlord Cuirass" "Warmonger Bow"
+	BaseType == "Amethyst Ring" "Ancestral Tiara" "Balanced Longsword" "Cinquedea" "Gold Amulet" "Gold Ring" "Imperial Greathelm" "Massive Mitts" "Prismatic Ring" "Ruby Ring" "Sapphire Ring" "Sleek Jacket" "Slipstrike Vest" "Swiftstalker Coat" "Topaz Ring" "Vile Robe" "Warmonger Bow"
 	SetFontSize 40
 	SetBorderColor 255 127 127
 	SetBackgroundColor 20 20 0 255
@@ -937,7 +937,7 @@ Show # %D6 $type->endgame->normalcraft->economy $tier->group3t2 !itemproperty_be
 	Corrupted False
 	ItemLevel >= 79
 	Rarity Normal
-	BaseType == "Ancestral Tiara" "Cinquedea" "Gold Amulet" "Massive Mitts" "Prismatic Ring" "Ruby Ring" "Solar Amulet" "Vile Robe"
+	BaseType == "Ancestral Tiara" "Gold Amulet" "Greatsword" "Massive Mitts" "Prismatic Ring" "Ruby Ring" "Solar Amulet" "Vile Robe"
 	SetFontSize 40
 	SetBorderColor 255 127 127
 	SetBackgroundColor 20 20 0 255
