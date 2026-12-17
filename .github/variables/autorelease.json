@@ -6,11 +6,11 @@
     },
     {
       "name": "version",
-      "value": "1.0.0c"
+      "value": "1.0.1"
     },
     {
       "name": "suffix",
-      "value": "A ton of finetuning"
+      "value": "Renamed currencies and added migration"
     }
   ]
 }

@@ -1,16 +1,11 @@
 template: |
   *All updates are also available through [FilterBlade](https://www.filterblade.xyz) and on the [PoE filter ladder](https://www.pathofexile.com/item-filter/ladder/follower). Major thanks to all patreon supporters to help us fund the continuous development. [Patreon](https://www.patreon.com/Neversink) supporters also receive a Patreon-exclusive [Filter-Auto-Updater](https://youtu.be/i8RJx0s0zsA).*
   
-  Several dozens of updates and fixes have been stacked into this version.
-  I apologize for not keeping with a well structured changelog.
-  
-  This was due to the overwhelming of changes
+  My sleep rhythm was luckilly messed up already and I was awake
   
   # CHANGES:
-  - Better tiering for 1h-swords, 2h-swords, daggers and traps
-  - Integration of all the new uniques as they got discovered
-  - A lot of smaller changes, such as itemlevel adjustments, minor strictness changes
-  - Augmentation orbs are less strict due to limited endgame supply
+  - Renamed the crimson to sanguard currencies
+  - Also all previous changes
   
   ------
 

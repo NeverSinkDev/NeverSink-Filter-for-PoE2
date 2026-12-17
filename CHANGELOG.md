@@ -7,6 +7,16 @@ Suggestions and feedback is highly welcome! Please take a moment to write in our
 Major thanks to all patreon supports to help us fund the continious development. [Patreon](https://www.patreon.com/Neversink) supporters.
 
 ----------------------------------
+# **VERSION 1.0.1** - Renamed currencies and added migration
+----------------------------------
+
+My sleep rhythm was luckilly messed up already and I was awake
+
+# CHANGES:
+- Renamed the crimson to sanguard currencies
+- Also all previous changes
+
+----------------------------------
 # **VERSION 1.0.0c** - A ton of finetuning
 ----------------------------------
 
