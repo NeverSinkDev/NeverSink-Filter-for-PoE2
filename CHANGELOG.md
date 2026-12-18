@@ -7,6 +7,16 @@ Suggestions and feedback is highly welcome! Please take a moment to write in our
 Major thanks to all patreon supports to help us fund the continious development. [Patreon](https://www.patreon.com/Neversink) supporters.
 
 ----------------------------------
+# **VERSION 1.0.2** - More tiering
+----------------------------------
+
+# CHANGES: 
+- Added tiering for the new Conquerors of Wraeclast currencies
+- Added tiering for some uniques and expedition currencies that were not eco-tiered yet
+- Finetuned the tiering of bases
+- Some minor changes
+
+----------------------------------
 # **VERSION 1.0.1** - Renamed currencies and added migration
 ----------------------------------
 
