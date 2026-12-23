@@ -6,11 +6,11 @@
     },
     {
       "name": "version",
-      "value": "1.0.1a"
+      "value": "1.0.3"
     },
     {
       "name": "suffix",
-      "value": "Renamed currencies and added migration"
+      "value": "New Bases and Stable Update"
     }
   ]
 }

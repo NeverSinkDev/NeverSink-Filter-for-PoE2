@@ -7,8 +7,24 @@ Suggestions and feedback is highly welcome! Please take a moment to write in our
 Major thanks to all patreon supports to help us fund the continious development. [Patreon](https://www.patreon.com/Neversink) supporters.
 
 ----------------------------------
+# **VERSION 1.0.3** - New Bases and Stable Update
+----------------------------------
+
+This update adds all the new bases from PoE2 patch 1.0.1 and also update the tiering of all items and gear.
+This is likely the last tiering update for the SSF/Stable PoE2 filters.
+
+# CHANGES: 
+- Updated the tiering to match the current state of the game and economy
+- Introduced 5 new PoE2 1.0.1 items
+- Significantly improved the basetype tiering based on the meta using some new tooling
+- The tiering for chancing bases, economy-based crafting bases is now calculated much more accurately with more sophisticated algorithms
+- A lot of small adjustments
+
+----------------------------------
 # **VERSION 1.0.2** - More tiering
 ----------------------------------
+
+This is an economy only update and the lead-up to the upcoming stable version.
 
 # CHANGES: 
 - Added tiering for the new Conquerors of Wraeclast currencies
