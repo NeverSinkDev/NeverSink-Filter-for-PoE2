@@ -7,6 +7,18 @@ Suggestions and feedback is highly welcome! Please take a moment to write in our
 Major thanks to all patreon supports to help us fund the continious development. [Patreon](https://www.patreon.com/Neversink) supporters.
 
 ----------------------------------
+# **VERSION 1.0.3a** - New base economy and finetuning
+----------------------------------
+
+Better integration of some select new bases into the economy
+
+# CHANGES: 
+- Added the new items added in 1.0.1 to the economy tiering algorithm
+- Better integrated logbook, signets and crisis fragments into the tiering
+- Fixed the unique Studded Boots visuals
+- Finetuning and improvements
+
+----------------------------------
 # **VERSION 1.0.3** - New Bases and Stable Update
 ----------------------------------
 

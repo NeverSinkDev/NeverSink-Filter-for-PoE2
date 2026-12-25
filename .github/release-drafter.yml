@@ -1,15 +1,13 @@
 template: |
   *All updates are also available through [FilterBlade](https://www.filterblade.xyz) and on the [PoE filter ladder](https://www.pathofexile.com/item-filter/ladder/follower). Major thanks to all patreon supporters to help us fund the continuous development. [Patreon](https://www.patreon.com/Neversink) supporters also receive a Patreon-exclusive [Filter-Auto-Updater](https://youtu.be/i8RJx0s0zsA).*
   
-  This update adds all the new bases from PoE2 patch 1.0.1 and also update the tiering of all items and gear.
-  This is likely the last tiering update for the SSF/Stable PoE2 filters.
+  Better integration of some select new bases into the economy
   
   # CHANGES:
-  - Updated the tiering to match the current state of the game and economy
-  - Introduced 5 new PoE2 1.0.1 items
-  - Significantly improved the basetype tiering based on the meta using some new tooling
-  - The tiering for chancing bases, economy-based crafting bases is now calculated much more accurately with more sophisticated algorithms
-  - A lot of small adjustments
+  - Added the new items added in 1.0.1 to the economy tiering algorithm
+  - Better integrated logbook, signets and crisis fragments into the tiering
+  - Fixed the unique Studded Boots visuals
+  - Finetuning and improvements
   
   ------
 
